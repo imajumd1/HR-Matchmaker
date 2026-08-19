@@ -1,0 +1,27 @@
+MARCUS CHEN
+Director of Analytics
+Austin, TX | marcus.chen@email.com | linkedin.com/in/marcuschen
+
+SUMMARY
+Analytics leader with 10 years in business intelligence and reporting. Strong Tableau, PowerBI, SQL, and Excel. Limited data-platform, governance, and engineering ownership; no C-level data strategy experience.
+
+EXPERIENCE
+
+Director of Analytics, Riverbank Retail — 2021–2026
+- Ran a 8-person analytics team delivering Tableau and PowerBI dashboards for merchandising and finance.
+- Built SQL reporting on Postgres and some Snowflake extracts; heavy Excel for board packs.
+- Partnered with operations stakeholders on KPIs and forecasting; did not own data governance or ETL architecture.
+- Introduced Looker for a single business unit; adoption remained mixed.
+
+Analytics Manager, BrightCart — 2017–2021
+- Self-serve Tableau, SQL, and Excel reporting; some Python pandas for ad-hoc analysis.
+- Reporting sat on warehouse extracts owned by another team; no platform or orchestration ownership.
+
+Business Analyst, Westline CPG — 2014–2017
+- Excel, PowerBI, and SQL against MySQL.
+
+SKILLS
+Tableau, PowerBI, Looker, SQL, Excel, Postgres, Snowflake (extracts), Python (pandas), analytics, forecasting, KPIs, stakeholder communication, agile
+
+EDUCATION
+M.S. Business Analytics, UT Austin | B.A. Economics, Rice University

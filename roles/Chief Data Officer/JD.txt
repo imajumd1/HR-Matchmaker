@@ -1,0 +1,29 @@
+CHIEF DATA OFFICER (CDO)
+Location: San Francisco, CA (hybrid) | Reports to: CEO | Type: Full-time executive
+
+About the role
+We are hiring a Chief Data Officer to own enterprise data strategy, analytics, and governance. The CDO will build a modern data platform, stand up a trusted analytics organization, and turn data into a competitive advantage for the business.
+
+Responsibilities
+- Set and execute the company-wide data strategy, including data architecture, analytics, and monetization.
+- Own data governance, data quality, privacy, and compliance (GDPR, CCPA) across all business units.
+- Lead the enterprise data platform: Snowflake, dbt, ETL/ELT pipelines, AWS cloud, and SQL-first analytics.
+- Build and mentor a high-performing team spanning data engineering, analytics, business intelligence, and data science.
+- Partner with product, finance, and operations stakeholders on forecasting, KPIs, and executive reporting.
+- Deliver self-serve analytics via Tableau, Looker, and PowerBI; reduce ad-hoc Excel reporting.
+- Establish a data catalog, lineage, and access controls; treat data as a managed product.
+- Guide responsible use of machine learning and statistics in production decisioning, in partnership with AI leadership.
+- Present data strategy, budget, and outcomes to the board and C-suite.
+
+Requirements
+- 12+ years in data, analytics, or data engineering, including 5+ years in executive or VP-level leadership.
+- Proven ownership of data governance, compliance, and enterprise data strategy.
+- Hands-on fluency with Snowflake, dbt, SQL, Python, AWS, Postgres, and modern ETL/ELT.
+- Experience standing up Tableau, Looker, or PowerBI at company scale.
+- Track record building analytics organizations and influencing senior stakeholders.
+- Strong communication, budgeting, and leadership skills.
+
+Preferred
+- Prior CDO, VP of Data, or Head of Analytics experience at a growth-stage SaaS company.
+- Familiarity with Kafka, Airflow, Spark, and Databricks.
+- Exposure to machine learning, statistics, and data science operating models.

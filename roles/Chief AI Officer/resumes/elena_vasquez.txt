@@ -1,0 +1,31 @@
+ELENA VASQUEZ
+Chief AI Officer | VP of Machine Learning
+San Francisco, CA | elena.vasquez@email.com | linkedin.com/in/elenavasquez
+
+SUMMARY
+AI executive with 14 years shipping machine learning and generative AI products. Former VP of AI at a public SaaS company; owned AI strategy, responsible AI, and a 55-person org across ML engineering, NLP research, and AI product.
+
+EXPERIENCE
+
+VP of AI, Helix Cloud — 2020–2026
+- Defined company-wide AI strategy for generative AI, NLP, and predictive machine learning; presented quarterly to the board.
+- Productized LLMs: RAG pipelines, fine-tuning, evaluation harnesses, cost controls, and production observability.
+- Owned the ML platform on AWS: Python, PyTorch, TensorFlow, Kubernetes, Docker, CI/CD, and model serving APIs.
+- Established responsible AI, ethics, and model-risk review for all customer-facing AI features.
+- Built MLOps standards with Prometheus, Grafana, experiment tracking, and incident response.
+- Partnered with product management on AI-native SaaS features; 3 products from 0 to GA.
+- Grew ML engineering and research from 18 to 55 people.
+
+Head of Machine Learning, Orion Robotics — 2015–2020
+- Led deep learning and NLP teams; production PyTorch and TensorFlow models on Kubernetes.
+- Introduced Docker-based training jobs, GCP experimentation, and Spark feature pipelines.
+- Published 2 papers on transformers and sequence models; 1 NLP patent.
+
+Senior ML Engineer, Vector Labs — 2012–2015
+- Built Python ML services, REST APIs, and early NLP classifiers for a B2B product.
+
+SKILLS
+Python, PyTorch, TensorFlow, NLP, LLMs, generative AI, RAG, Kubernetes, Docker, AWS, GCP, CI/CD, MLOps, Prometheus, Grafana, Spark, Kafka, Databricks, responsible AI, ethics, product management, leadership, stakeholder communication
+
+EDUCATION
+Ph.D. Computer Science (NLP), Carnegie Mellon | B.S. Computer Science, MIT

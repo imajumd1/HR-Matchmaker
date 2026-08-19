@@ -1,0 +1,30 @@
+PRIYA SHARMA
+Chief Data Officer | VP of Data
+San Francisco, CA | priya.sharma@email.com | linkedin.com/in/priyasharma
+
+SUMMARY
+Data executive with 15 years building analytics organizations and enterprise data platforms. Former VP of Data at a Series D SaaS company; owned data strategy, governance, and a 40-person team spanning data engineering, analytics, and business intelligence.
+
+EXPERIENCE
+
+VP of Data, Northstar SaaS — 2021–2026
+- Owned company-wide data strategy, Snowflake warehouse, dbt transformation layer, and AWS data platform.
+- Stood up data governance, catalog, lineage, and GDPR/CCPA compliance; reduced PII incidents to zero for 8 quarters.
+- Built self-serve analytics on Tableau and Looker; cut ad-hoc Excel reporting by 70%.
+- Led ETL/ELT modernization (Airflow, Kafka, Postgres, SQL); 99.5% pipeline SLA.
+- Partnered with finance and product stakeholders on forecasting, KPIs, and board reporting.
+- Grew the analytics and data engineering organization from 12 to 40; owned budget and hiring.
+
+Director of Analytics, Helios Health — 2016–2021
+- Built PowerBI executive dashboards and SQL-first reporting for operations and clinical leadership.
+- Introduced Python and statistics for cohort analysis; partnered with data science on production decisioning.
+- Established data quality SLAs and access controls across 12 business units.
+
+Senior Data Engineer, Lattice Systems — 2011–2016
+- Designed ETL pipelines, AWS (S3, Redshift), SQL, Python, and Spark jobs for a B2B SaaS product.
+
+SKILLS
+Snowflake, dbt, SQL, Python, AWS, Postgres, Tableau, Looker, PowerBI, Airflow, Kafka, Spark, ETL, ELT, data governance, compliance, analytics, leadership, stakeholder management, budgeting, statistics, machine learning operating models
+
+EDUCATION
+MBA, UC Berkeley Haas | B.S. Statistics, Stanford University

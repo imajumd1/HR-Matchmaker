@@ -1,0 +1,27 @@
+JAMES OKONKWO
+Head of ML Engineering
+New York, NY | james.okonkwo@email.com | linkedin.com/in/jamesokonkwo
+
+SUMMARY
+Hands-on ML engineering leader with 11 years building production machine learning platforms. Strong in PyTorch, Kubernetes, and MLOps. Limited executive exposure; no board-level AI strategy or responsible-AI program ownership.
+
+EXPERIENCE
+
+Head of ML Engineering, Brightline — 2022–2026
+- Built the ML platform: Python, PyTorch, Docker, Kubernetes, and AWS SageMaker-adjacent serving.
+- Owned CI/CD for model deployment, Prometheus monitoring, and Grafana dashboards.
+- Led a team of 12 ML engineers; focused on reliability, latency, and cost of inference.
+- Supported NLP and computer-vision models in production; did not own LLM product strategy.
+
+Staff ML Engineer, Nimbus Data — 2018–2022
+- Productionized TensorFlow and scikit-learn models; Spark feature pipelines; Kafka event streams.
+- Introduced experiment tracking and model registries; partnered with data science on training data.
+
+ML Engineer, Apex Analytics — 2015–2018
+- Python, pandas, numpy, SQL; batch scoring jobs on Linux.
+
+SKILLS
+Python, PyTorch, TensorFlow, Kubernetes, Docker, AWS, CI/CD, MLOps, Prometheus, Grafana, Spark, Kafka, NLP, SQL, Linux, microservices, REST APIs
+
+EDUCATION
+M.S. Computer Science, Columbia University | B.S. Electrical Engineering, University of Michigan

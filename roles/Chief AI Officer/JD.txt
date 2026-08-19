@@ -1,0 +1,29 @@
+CHIEF AI OFFICER (CAIO)
+Location: San Francisco, CA (hybrid) | Reports to: CEO | Type: Full-time executive
+
+About the role
+We are hiring a Chief AI Officer to own AI strategy, responsible AI, and the machine learning platform. The CAIO will take generative AI and classical ML from experiments into production products, with clear governance, safety, and business outcomes.
+
+Responsibilities
+- Define and execute company-wide AI strategy spanning generative AI, NLP, and predictive machine learning.
+- Own the ML platform: Python, PyTorch, TensorFlow, Kubernetes, Docker, AWS, and CI/CD for model deployment.
+- Lead LLM productization — evaluation, RAG, fine-tuning, observability, and cost control.
+- Establish responsible AI, model risk, ethics, and safety review for all production AI systems.
+- Build and mentor teams across ML engineering, research, applied NLP, and AI product.
+- Partner with product management and engineering on AI-native features, APIs, and SaaS roadmaps.
+- Set MLOps standards: experiment tracking, monitoring, Prometheus/Grafana observability, and incident response.
+- Represent AI strategy to the board, customers, and regulators; communicate clearly with non-technical stakeholders.
+- Coordinate with the data organization on training data quality, feature stores, and governance.
+
+Requirements
+- 12+ years in machine learning, AI, or related research/engineering, including 5+ years leading ML or AI organizations.
+- Deep hands-on background in Python, PyTorch or TensorFlow, NLP, and production ML systems.
+- Experience shipping LLM or generative AI products (RAG, fine-tuning, evaluation harnesses).
+- Proven leadership of MLOps, Kubernetes, Docker, and cloud (AWS or GCP) platforms.
+- Demonstrated responsible AI, ethics, and model-risk governance in a regulated or customer-facing environment.
+- Strong product sense, stakeholder communication, and executive leadership.
+
+Preferred
+- Prior CAIO, VP of AI, Head of Machine Learning, or equivalent role.
+- Research publications or patents in NLP, deep learning, or transformers.
+- Familiarity with Databricks, Spark, Kafka, and feature-store architectures.

@@ -1,0 +1,11 @@
+role,rank,shortlist,candidate,current_title,keyword_score,recommendation,ai_fit,key_gaps
+Chief Data Officer,1,yes,Priya Sharma,VP of Data / CDO-track,93.3,Advance,"Owns data strategy, Snowflake/dbt platform, governance, and a 40-person analytics org. Closest CDO profile in the pool.","Token gaps only: cloud (has AWS), communication"
+Chief Data Officer,2,yes,Marcus Chen,Director of Analytics,46.7,Stretch / not CDO,"Strong BI (Tableau, PowerBI, SQL) but no enterprise platform, governance, or VP-level data strategy.","airflow, dbt, compliance, leadership, AWS, Snowflake platform ownership"
+Chief Data Officer,3,yes,Elena Vasquez,VP of AI,40.0,Wrong seat,"Excellent AI executive; thin on warehouse, BI, and data governance. Better as CAIO.","snowflake, dbt, tableau, powerbi, etl, analytics, compliance"
+Chief Data Officer,4,no,James Okonkwo,Head of ML Engineering,36.7,Pass for CDO,"Production ML platform leader, not a data-organization executive.","BI stack, governance, Snowflake/dbt, stakeholder leadership"
+Chief Data Officer,5,no,Sarah Kim,Chief Marketing Officer,23.3,Do not advance,"Marketing executive. Overlap is generic leadership/comms, not data.",Almost all data-platform and analytics requirements
+Chief AI Officer,1,yes,Elena Vasquez,VP of AI / CAIO-track,90.0,Advance,"Owns AI strategy, LLMs, responsible AI, and a 55-person ML org. Closest CAIO profile in the pool.","Token gaps only: caio title, monitoring (has Prometheus/Grafana), data"
+Chief AI Officer,2,yes,James Okonkwo,Head of ML Engineering,66.7,Strong #2 / not CAIO,"Deep MLOps, PyTorch, Kubernetes. No board-level AI strategy, responsible AI, or LLM product ownership.","leadership, stakeholder, responsible AI, GCP, SaaS product, CAIO"
+Chief AI Officer,3,yes,Priya Sharma,VP of Data,43.3,Wrong seat,Data executive with light ML operating-model exposure. Not an AI product or research leader.,"pytorch, tensorflow, nlp, kubernetes, docker, MLOps, LLMs"
+Chief AI Officer,4,no,Marcus Chen,Director of Analytics,16.7,Pass for CAIO,Analytics/BI background; no machine learning or AI platform experience.,"ML stack, NLP, LLMs, MLOps, cloud"
+Chief AI Officer,5,no,Sarah Kim,Chief Marketing Officer,10.0,Do not advance,"Marketing executive. No AI, ML, or technical platform experience.",Almost all AI/ML requirements
